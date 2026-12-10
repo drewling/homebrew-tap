@@ -15,7 +15,7 @@ cask "hull" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Hull.app"
   binary "#{appdir}/Hull.app/Contents/MacOS/hull"
