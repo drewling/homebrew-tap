@@ -18,7 +18,6 @@ cask "hull" do
   depends_on macos: :tahoe
 
   app "Hull.app"
-  binary "#{appdir}/Hull.app/Contents/MacOS/hull"
 
   zap trash: "~/Library/Application Support/Hull"
 
