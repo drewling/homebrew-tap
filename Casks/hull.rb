@@ -1,6 +1,6 @@
 cask "hull" do
-  version "0.1.0-alpha.17"
-  sha256 "69e600af80c15cad73b1e45931a29b8ac7c5f2132048fd0cea860aae82903820"
+  version "0.1.0-alpha.18"
+  sha256 "d1d48c094adebb893d7dbfa614e77779c84ba8976ab9a786ac571218f46c1688"
 
   url "https://github.com/drewling/hull/releases/download/v#{version}/Hull-v#{version}-macos-arm64.zip"
   name "Hull"
