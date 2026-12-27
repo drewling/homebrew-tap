@@ -20,11 +20,4 @@ cask "hull" do
   app "Hull.app"
 
   zap trash: "~/Library/Application Support/Hull"
-
-  caveats <<~EOS
-    Hull releases are signed with an Apple Development certificate and are not
-    notarized yet, so macOS may block the first launch. Read
-      https://github.com/drewling/hull/blob/main/docs/usage.md#download-and-start
-    before opening it.
-  EOS
 end
